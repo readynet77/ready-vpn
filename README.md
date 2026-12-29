@@ -39,10 +39,10 @@
 
 | Платформа | Версия | Официальная страница | Прямое зеркало (GitHub Releases) |
 | :--- | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `v3.5.29` | [readynet.site/windows](https://readynet.site/windows) | [`ReadyVPN-Setup-3.5.29.exe`](https://github.com/readynet77/ready-vpn/releases/latest) |
-| **Android 8.0+** | `v3.5.28` | [readynet.site/android](https://readynet.site/android) | [`ReadyVPN-3.5.28-Android.apk`](https://github.com/readynet77/ready-vpn/releases/latest) |
-| **Linux (Ubuntu / Debian)** | `v3.5.28` | [readynet.site/linux](https://readynet.site/linux) | [`ReadyVPN-3.5.28-linux-amd64.deb`](https://github.com/readynet77/ready-vpn/releases/latest) |
-| **Linux (Arch / Fedora)** | `v3.5.28` | [readynet.site/linux](https://readynet.site/linux) | [`ReadyVPN-3.5.28-linux-x86_64.tar.gz`](https://github.com/readynet77/ready-vpn/releases/latest) |
+| **Windows 10 / 11 (x64)** | `v3.5.29` | [readynet.site/windows](https://readynet.site/windows) | [`Ready-Setup-3.5.29.exe`](https://github.com/readynet77/ready-vpn/releases/latest) |
+| **Android 8.0+** | `v3.5.28` | [readynet.site/android](https://readynet.site/android) | [`Ready-3.5.28-Android.apk`](https://github.com/readynet77/ready-vpn/releases/latest) |
+| **Linux (Ubuntu / Debian)** | `v3.5.28` | [readynet.site/linux](https://readynet.site/linux) | [`Ready-3.5.28-linux-amd64.deb`](https://github.com/readynet77/ready-vpn/releases/latest) |
+| **Linux (Arch / Fedora)** | `v3.5.28` | [readynet.site/linux](https://readynet.site/linux) | [`Ready-3.5.28-linux-x86_64.tar.gz`](https://github.com/readynet77/ready-vpn/releases/latest) |
 | **iPhone, iPad & macOS** | App Store | [readynet.site/iphone](https://readynet.site/iphone) | Импорт в 1 клик через Happ |
 
 ### Быстрый старт (меньше 1 минуты)
